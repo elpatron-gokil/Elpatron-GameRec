@@ -1,0 +1,16 @@
+name: Build Module ZIP
+on:
+  push:
+    branches: [ main ]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package Module
+        run: zip -r Elpatron_GameRec.zip module.prop action.sh
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Elpatron_GameRec
+          path: Elpatron_GameRec.zip
