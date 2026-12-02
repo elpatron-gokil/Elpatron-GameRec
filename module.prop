@@ -1,6 +1,6 @@
 id=elpatron_gamerec
 name=Elpatron Lite Game Recorder (120Hz Auto)
-version=v1.5
-versionCode=6
+version=v1.7
+versionCode=8
 author=elpatron-gokil
-description=Optimasi perekam bawaan Infinix & SC Discord: Auto 120Hz, low-priority CPU/IO recorder, serta rekam cepat 720x1624.
+description=Perekam layar ringan 720x1624 + Auto 120Hz (Record & SC Discord), menonaktifkan perekam bawaan Infinix yang berat.
